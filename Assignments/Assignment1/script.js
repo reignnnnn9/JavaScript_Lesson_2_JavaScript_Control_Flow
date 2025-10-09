@@ -1,16 +1,16 @@
 // Assignment 1
 
-function calcArea(a,b) {
-    return a*b;
-}
+function calcArea(length, width) {
+    return length*width;
+};
 
-const calcPerimeter = function(a,b) {
-    return 2*(a+b);
-}
+const calcPerimeter = function(length, width) {
+    return 2*(length + width);
+};
 
-const calcDiagonal = (a,b) => {
-    return 
-}
+const calcDiagonal = (length, width) => {
+    return Math.sqrt(length * length + width * width);
+};
 
 let length = 5;
 let width = 3;

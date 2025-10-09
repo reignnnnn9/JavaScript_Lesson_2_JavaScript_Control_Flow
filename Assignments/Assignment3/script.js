@@ -2,18 +2,30 @@
 // 1. Create a function that prints multiplication table
 function multiplicationTable(number) {
     console.log(`=== Multiplication Table for ${number} ===`);
-    // Your code here
-}
+    for (let i = 1; i <= 10; i++) {
+        console.log(`${number} x ${i} = ${number * i}`);
+    }
+};
 
 // 2. Create a function that finds the sum of all numbers in an array
 function sumArray(numbers) {
-    // Your code here
-}
+    let sum = 0;
+    for (let num of numbers) {
+        sum += num;
+    }
+    return sum;
+};
 
 // 3. Create a function that finds the largest number in an array
 function findLargest(numbers) {
-    // Your code here
-}
+    let largest = numbers[0];
+    for (let i = 1; i < numbers.length; i++) {
+        if (numbers[i] > largest) {
+            largest = numbers[i];
+        }
+    }
+    return largest;
+};
 
 // 4. Create a function that prints numbers 1 to 100, but skips multiples of 7
 function printNumbersSkipSeven() {
@@ -23,7 +35,7 @@ function printNumbersSkipSeven() {
         }
         console.log(i)
     }
-}
+};
 
 // 5. Test all functions
 console.log("=== Loop Practice ===");

@@ -8,7 +8,7 @@ function checkNumber(number) {
     } else {
         return 'Negative';
     }
-}
+};
 
 // 2. Create a function that determines the season based on month
 function getSeason(month) {
@@ -38,12 +38,35 @@ function getSeason(month) {
         case 12:
             return "Winter";
     }
-}
+};
+
+// // Or could have done
+// function getSeason(month) {
+//     if (month >= 3 && month <= 5) {
+//         return "Spring";
+//     } else if (month >= 6 && month <= 8) {
+//         return "Summer";
+//     } else if (month >= 9 && month <= 11) {
+//         return "Fall";
+//     } else {
+//         return "Winter";
+//     }
+// }
 
 // 3. Create a function that calculates discount based on age
 function calculateDiscount(age, price) {
     return age <= 16 ? 10 : age >= 70 ? 20 : 0
-}
+};
+// // Or could have done
+// function calculateDiscount(age, price) {
+//     if (age < 18) {
+//         return price * 0.1; // 10% discount
+//     } else if (age >= 65) {
+//         return price * 0.2; // 20% discount
+//     } else {
+//         return 0; // No discount
+//     }
+// };
 
 // 4. Test all functions
 console.log("=== Decision Making Practice ===");
